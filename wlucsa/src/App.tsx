@@ -92,7 +92,7 @@ const App: React.FC = () => {
           <MapUpdater center={selected.coordinates} />
           <TileLayer
             attribution='&copy; <a href="https://carto.com/attributions">CartoDB</a>'
-            url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
+            url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=cb1_3w49_1_6914a3f4e0eb87adc42b082d"
           />
           {filteredLocations.map((loc) => (
             <Marker 
